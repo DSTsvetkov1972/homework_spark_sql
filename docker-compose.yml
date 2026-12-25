@@ -1,0 +1,13 @@
+services:
+  spark-master:
+    image: apache/spark:3.5.0
+    container_name: spark-master
+    stdin_open: true
+    tty: true
+    ports:
+      - "8080:8080"
+      - "7077:7077"
+      - "4040:4040"
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    volumes:
+      - ${HOME}/projects/spark_sql/input:/opt/spark/tmp/input
