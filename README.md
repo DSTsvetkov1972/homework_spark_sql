@@ -19,6 +19,7 @@ docker exec -it spark-master /opt/spark/bin/pyspark --master local[*]
 ```
 
 5. Копируем скрипт в pyspark и запускаем
+![Результат Task 1](pyspark_shell.png)
 
 6. Открываем новый терминал и копируем результат работы скрипта в папку проекта
 ```
